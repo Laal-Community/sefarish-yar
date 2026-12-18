@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    image: sefarish-yar:0.1.0
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./data:/data
+    # Only needed in webhook mode (WEBHOOK_URL set); put a TLS reverse proxy in front.
+    # ports:
+    #   - "8080:8080"
