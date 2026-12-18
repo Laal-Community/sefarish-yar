@@ -1,0 +1,28 @@
+{
+  "_note": "SAMPLE DATA — made-up products and illustrative AFN prices for demo/testing only. Replace with your own catalog. / داده نمونه — قیمت‌ها ساختگی و فقط برای آزمایش هستند.",
+  "products": [
+    {
+      "category": "برنج و حبوبات",
+      "name": "برنج سیلا (۵ کیلو)",
+      "price": 850,
+      "description": "نمونه — برنج دانه‌دراز"
+    },
+    { "category": "برنج و حبوبات", "name": "دال نخود (۱ کیلو)", "price": 120, "description": "نمونه" },
+    { "category": "برنج و حبوبات", "name": "نخود (۱ کیلو)", "price": 110, "description": "نمونه" },
+    { "category": "آرد و روغن", "name": "آرد گندم (۱۰ کیلو)", "price": 520, "description": "نمونه" },
+    { "category": "آرد و روغن", "name": "روغن پخت (۵ لیتر)", "price": 780, "description": "نمونه" },
+    { "category": "چای و شکر", "name": "چای سبز (۵۰۰ گرام)", "price": 260, "description": "نمونه" },
+    { "category": "چای و شکر", "name": "بوره (۱ کیلو)", "price": 75, "description": "نمونه — شکر سفید" },
+    { "category": "لبنیات و تخم", "name": "شیر (۱ لیتر)", "price": 60, "description": "نمونه" },
+    { "category": "لبنیات و تخم", "name": "تخم مرغ (۳۰ دانه)", "price": 340, "description": "نمونه" },
+    { "category": "سبزی و میوه", "name": "پیاز (۱ کیلو)", "price": 35, "description": "نمونه" },
+    { "category": "سبزی و میوه", "name": "بادنجان رومی (۱ کیلو)", "price": 50, "description": "نمونه" },
+    {
+      "category": "سبزی و میوه",
+      "name": "کچالو (۱ کیلو)",
+      "price": 40,
+      "description": "نمونه",
+      "available": false
+    }
+  ]
+}
