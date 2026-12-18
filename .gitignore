@@ -151,3 +151,9 @@ temp/
 
 generated/
 artifacts/
+
+# ==============================
+# Sefarish-Yar runtime data (SQLite DB, imported catalogs)
+# ==============================
+
+data/
